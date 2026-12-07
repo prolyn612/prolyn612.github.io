@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>字幕在线观看国产 - 观影指南与字幕库 | 语映平台</title>
+<meta name="description" content="语映平台专注字幕在线观看国产影视内容，提供清晰多语言字幕、影单解析与观影技巧，帮助观众更顺畅地理解国产剧集与纪录片。">
+<meta name="keywords" content="字幕在线观看国产,国产字幕,在线观影,多语言字幕,国产剧集,观影指南">
+<link rel="canonical" href="https://www.yuying-subtitle.example/">
+<meta property="og:title" content="字幕在线观看国产 - 观影指南与字幕库 | 语映平台">
+<meta property="og:description" content="语映平台专注字幕在线观看国产影视内容，提供清晰多语言字幕、影单解析与观影技巧。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "语映字幕",
+  "alternateName": "语映平台",
+  "url": "https://www.yuying-subtitle.example/",
+  "description": "专注字幕在线观看国产影视内容的多语言字幕与观影解析平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "语映字幕",
+    "url": "https://www.yuying-subtitle.example/"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#2f4fd6;
+    --brand-dark:#1f37a0;
+    --brand-soft:#e8ecfd;
+    --accent:#e08a2e;
+    --ink:#182033;
+    --ink-soft:#4a5470;
+    --line:#dfe4f2;
+    --bg:#f6f8fe;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(31,55,160,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  h1,h2,h3{line-height:1.35;letter-spacing:.2px}
+  h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin-bottom:.55em}
+  h3{font-size:clamp(1.06rem,1.8vw,1.25rem);margin-bottom:.4em}
+  p{color:var(--ink-soft)}
+  .eyebrow{color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:.6em}
+
+  /* ==== Header ==== */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;position:relative}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink)}
+  .logo:hover{text-decoration:none;color:var(--brand-dark)}
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),#6f8bff);
+    display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  }
+  .nav-links{display:flex;align-items:center;gap:1.4rem;list-style:none;font-size:.95rem;font-weight:600}
+  .nav-links a{color:var(--ink-soft)}
+  .nav-links a:hover{color:var(--brand);text-decoration:none}
+  .nav-actions{display:flex;align-items:center;gap:.6rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    border:1px solid transparent;border-radius:999px;
+    padding:.5rem 1.05rem;font-size:.92rem;font-weight:700;
+    cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;
+    background:var(--brand);color:#fff;
+  }
+  .btn:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-1px);box-shadow:0 6px 16px rgba(31,55,160,.28)}
+  .btn.ghost{background:transparent;color:var(--brand);border-color:var(--line)}
+  .btn.ghost:hover{background:var(--brand-soft);color:var(--brand-dark);box-shadow:none}
+  .menu-toggle{
+    display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+    padding:.45rem .7rem;font-size:1.2rem;cursor:pointer;color:var(--ink);
+  }
+
+  /* ==== Hero ==== */
+  .hero{position:relative;overflow:hidden;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem)}
+  .hero::before{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      radial-gradient(900px 420px at 82% -10%,rgba(111,139,255,.28),transparent 65%),
+      radial-gradient(720px 380px at 4% 20%,rgba(224,138,46,.16),transparent 60%),
+      var(--bg);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+  .hero h1{font-size:clamp(1.85rem,4.6vw,3.15rem);margin-bottom:.55rem;color:var(--ink)}
+  .hero .lead{font-size:clamp(1rem,1.7vw,1.12rem);max-width:36em;margin-bottom:1.5rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none}
+  .hero-stats strong{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+  .hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+  .hero-figure{position:relative}
+  .hero-figure img{border-radius:calc(var(--radius) + 6px);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-badge{
+    position:absolute;left:-14px;bottom:18px;background:#fff;border-radius:12px;
+    padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--brand-dark);
+    display:flex;align-items:center;gap:.45rem;
+  }
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:0 0 auto}
+
+  /* ==== Sections ==== */
+  section.block{padding:clamp(2.4rem,5vw,4rem) 0}
+  section.block.alt{background:#fff;border-block:1px solid var(--line)}
+  .sec-head{max-width:44em;margin-bottom:2rem}
+  .sec-head p{font-size:1rem}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d3f5}
+  .card .tagnum{
+    display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+    background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.9rem;margin-bottom:.9rem;
+  }
+  .card h3{color:var(--ink)}
+  .card p{font-size:.95rem}
+
+  /* ==== Feature split ==== */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+  .check-list{list-style:none;display:grid;gap:.7rem;margin-top:1.1rem}
+  .check-list li{position:relative;padding-left:1.7rem;color:var(--ink-soft);font-size:.98rem}
+  .check-list li::before{
+    content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+  }
+
+  /* ==== Filter chips ==== */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+    transition:all .15s ease;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+  /* ==== Watch cards ==== */
+  .watch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .watch-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .18s ease,box-shadow .18s ease;
+  }
+  .watch-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .watch-card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden}
+  .watch-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+  .watch-card:hover .thumb img{transform:scale(1.05)}
+  .lang-tag{
+    position:absolute;top:10px;left:10px;background:rgba(24,32,51,.78);color:#fff;
+    font-size:.75rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+  }
+  .watch-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .watch-body h3{font-size:1.06rem;margin:0}
+  .watch-body p{font-size:.9rem;flex:1}
+  .meta-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.3rem}
+  .meta-row small{color:var(--ink-soft);font-size:.8rem}
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.35rem;background:var(--brand-soft);
+    border:none;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;font-weight:700;
+    color:var(--brand-dark);cursor:pointer;transition:background .15s ease,color .15s ease;
+  }
+  .like-btn:hover{background:#d6defc}
+  .like-btn.liked{background:var(--accent);color:#fff}
+  .like-btn.liked:hover{background:#c9781f}
+
+  /* ==== FAQ ==== */
+  .faq-list{display:grid;gap:.8rem;max-width:54em}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+    padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover{color:var(--brand)}
+  .faq-q .chev{transition:transform .2s ease;color:var(--brand);font-weight:800}
+  .faq-item.open .chev{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .25s ease;padding:0 1.2rem}
+  .faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+  .faq-a p{font-size:.94rem}
+
+  /* ==== Notes / tips ==== */
+  .note-strip{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+  }
+  .note{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+    border-radius:10px;padding:1.05rem 1.15rem;
+  }
+  .note h3{font-size:1rem;margin-bottom:.25rem}
+  .note p{font-size:.9rem}
+
+  /* ==== Footer ==== */
+  footer.site{background:#131a2b;color:#b9c2da;padding:clamp(2.2rem,4.5vw,3.4rem) 0 1.6rem}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+  footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+  footer.site a{color:#b9c2da}
+  footer.site a:hover{color:#fff}
+  footer.site ul{list-style:none;display:grid;gap:.45rem;font-size:.9rem}
+  .foot-brand p{font-size:.9rem;color:#9aa5c2;max-width:30em}
+  .foot-brand .logo{color:#fff;margin-bottom:.8rem}
+  .foot-brand .logo:hover{color:#fff}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+    font-size:.83rem;color:#8f9ab8;
+  }
+
+  /* ==== Utility ==== */
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,140%);
+    background:#182033;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.9rem;font-weight:600;box-shadow:0 10px 30px rgba(24,32,51,.32);
+    z-index:99;transition:transform .3s ease;pointer-events:none;
+  }
+  .toast.show{transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+    display:grid;place-items:center;box-shadow:0 8px 22px rgba(31,55,160,.35);
+    opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease,transform .2s ease;
+    z-index:60;
+  }
+  .to-top.show{opacity:1;visibility:visible}
+  .to-top:hover{transform:translateY(-3px)}
+
+  /* ==== Responsive ==== */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem}
+    .hero-figure{max-width:560px}
+    .grid-3,.watch-grid{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .note-strip{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:inline-block}
+    .nav-links{
+      position:absolute;top:100%;left:0;right:0;
+      background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:flex-start;gap:0;
+      padding:0 1rem;max-height:0;overflow:hidden;transition:max-height .28s ease;
+      box-shadow:0 14px 26px rgba(31,55,160,.10);
+    }
+    .nav-links.open{max-height:360px;padding:.4rem 1rem 1rem}
+    .nav-links li{width:100%}
+    .nav-links a{display:block;padding:.75rem .25rem;border-bottom:1px dashed var(--line)}
+    .nav-actions .btn{padding:.45rem .8rem;font-size:.85rem}
+    .grid-3,.watch-grid,.grid-2,.split{grid-template-columns:1fr}
+    .hero-stats{gap:1.1rem}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-badge{left:8px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="语映字幕首页">
+      <span class="logo-mark" aria-hidden="true">语</span>
+      <span>语映字幕</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#intro">平台介绍</a></li>
+      <li><a href="#library">字幕影库</a></li>
+      <li><a href="#guide">观影指南</a></li>
+      <li><a href="#insight">字幕解析</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#library" class="btn ghost">开始浏览</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">多语言字幕 · 国产影视</p>
+        <h1>字幕在线观看国产</h1>
+        <p class="lead">语映字幕为观众提供一站式的<span>字幕在线观看国产</span>体验：从年代剧、现实题材到纪录短片，配合校对清晰的中文与多语言字幕，让每一句台词都能被准确读懂。我们不追逐喧闹，只把字幕这件事做扎实。</p>
+        <div class="hero-actions">
+          <a href="#library" class="btn">进入字幕影库</a>
+          <a href="#guide" class="btn ghost">阅读观影指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>1,200+</strong><span>部次字幕校对</span></li>
+          <li><strong>9 种</strong><span>可切换语言</span></li>
+          <li><strong>98.6%</strong><span>时间轴对齐度</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=880&q=70" alt="影院放映厅内观众观看国产影片并阅读字幕的场景" loading="eager" width="880" height="660">
+        <figcaption class="hero-badge"><span class="dot" aria-hidden="true"></span>字幕在线观看国产 · 每日更新</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="block" id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Platform</p>
+        <h2>为什么选择语映做国产字幕观看的入口</h2>
+        <p>国产影视的魅力，常藏在方言俚语、行业术语与时代语境里。字幕在线观看国产，难点从不是“有没有字幕”，而是“字幕是否经得起细看”。语映字幕以人工校对为核心，建立从听录、断句到时间轴的多道流程，让观众在观看国产剧集与纪录片时，少一些错译，多一些理解。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tagnum">01</span>
+          <h3>人工听录，拒绝机翻堆砌</h3>
+          <p>每一条字幕都经过听录与二次校对，方言、成语与专业名词单独建档，避免机器直译造成的语义错位。字幕在线观看国产时，观众能读到更贴近原意的表达。</p>
+        </article>
+        <article class="card">
+          <span class="tagnum">02</span>
+          <h3>时间轴精细对齐</h3>
+          <p>以台词呼吸点为单位切分时间轴，长句不挤、短句不空。针对快节奏对白与群戏场景，我们采用逐句复核，保证字幕与画面同步，观影时不跳戏。</p>
+        </article>
+        <article class="card">
+          <span class="tagnum">03</span>
+          <h3>多语言版本并行</h3>
+          <p>中文、英文、日文、韩文等版本同步维护，译名与术语统一表集中管理，便于海外观众在字幕在线观看国产内容时保持人物关系与称谓的一致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library / filter -->
+  <section class="block alt" id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Library</p>
+        <h2>字幕影库：按题材挑选你的下一部</h2>
+        <p>下方影单按题材分类，点击标签即可筛选。每个条目都标注字幕语言与校对状态，方便你在字幕在线观看国产内容前快速判断是否合口味。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按题材筛选影单">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="drama">年代剧</button>
+        <button class="chip" data-filter="real">现实题材</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+        <button class="chip" data-filter="short">短剧集</button>
+      </div>
+      <div class="watch-grid" id="watchGrid">
+        <article class="watch-card" data-cat="drama">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="年代剧场景中老式街巷与人物对白字幕" loading="lazy" width="640" height="400">
+            <span class="lang-tag">中 / 英</span>
+          </div>
+          <div class="watch-body">
+            <h3>《长巷旧事》</h3>
+            <p>以北方老城为背景的年代群像剧，方言对白密集。字幕组为地方俚语添加了简明注释，让字幕在线观看国产的观众也能读懂时代细节。</p>
+            <div class="meta-row">
+              <small>字幕校对：已完成</small>
+              <button class="like-btn" data-like="长巷旧事" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="watch-card" data-cat="real">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=640&q=70" alt="现实题材国产影片中城市夜景与人物独白字幕" loading="lazy" width="640" height="400">
+            <span class="lang-tag">中 / 日</span>
+          </div>
+          <div class="watch-body">
+            <h3>《夜班车》</h3>
+            <p>聚焦城市夜归人的现实题材作品，对白克制。字幕保留口语停顿与语气词，帮助观众在字幕在线观看国产时体会人物情绪层次。</p>
+            <div class="meta-row">
+              <small>字幕校对：已完成</small>
+              <button class="like-btn" data-like="夜班车" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="watch-card" data-cat="doc">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="自然纪录片画面配合中文解说字幕" loading="lazy" width="640" height="400">
+            <span class="lang-tag">中 / 英 / 韩</span>
+          </div>
+          <div class="watch-body">
+            <h3>《山海有信》</h3>
+            <p>自然与人文交织的国产纪录片，解说词密度高。字幕组为地理名词和物种名称建立术语表，让字幕在线观看国产的科普内容更准确。</p>
+            <div class="meta-row">
+              <small>字幕校对：已完成</small>
+              <button class="like-btn" data-like="山海有信" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="watch-card" data-cat="short">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=640&q=70" alt="短剧集画面中人物对话与中文字幕展示" loading="lazy" width="640" height="400">
+            <span class="lang-tag">中</span>
+          </div>
+          <div class="watch-body">
+            <h3>《三分钟以后》</h3>
+            <p>每集三分钟的城市短剧集，节奏明快。字幕采用轻量化排版，避免遮挡画面，适合在移动端字幕在线观看国产短内容的场景。</p>
+            <div class="meta-row">
+              <small>字幕校对：已完成</small>
+              <button class="like-btn" data-like="三分钟以后" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="watch-card" data-cat="drama">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=640&q=70" alt="年代剧舞台灯光下人物演唱与歌词字幕" loading="lazy" width="640" height="400">
+            <span class="lang-tag">中 / 英</span>
+          </div>
+          <div class="watch-body">
+            <h3>《梨园春深》</h3>
+            <p>以戏曲班社兴衰为主线的年代剧。唱词与念白分别排版，字幕在线观看国产戏曲片段时，观众可对照念白理解剧情推进。</p>
+            <div class="meta-row">
+              <small>字幕校对：已完成</small>
+              <button class="like-btn" data-like="梨园春深" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="watch-card" data-cat="real">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=640&q=70" alt="现实题材国产影片中老人在窗前阅读字幕" loading="lazy" width="640" height="400">
+            <span class="lang-tag">中 / 英</span>
+          </div>
+          <div class="watch-body">
+            <h3>《回南天》</h3>
+            <p>讲述南方小城家庭变迁的现实题材作品，环境音与方言交错。字幕保留必要的语气提示，让字幕在线观看国产家庭题材时更有代入感。</p>
+            <div class="meta-row">
+              <small>字幕校对：已完成</small>
+              <button class="like-btn" data-like="回南天" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide split -->
+  <section class="block" id="guide">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=880&q=70" alt="观众在笔记本前观看国产影片并调整字幕设置" loading="lazy" width="880" height="605">
+      </figure>
+      <div>
+        <p class="eyebrow">Guide</p>
+        <h2>字幕在线观看国产的四个实用习惯</h2>
+        <p>字幕不是画面的附属品，而是理解作品的另一条线索。以下习惯来自长期校对与观影经验，帮助你在字幕在线观看国产内容时获得更完整的体验。</p>
+        <ul class="check-list">
+          <li>先看字幕版本说明：同一部片可能提供“直译版”与“意译版”，前者贴近原文，后者更顺口。</li>
+          <li>遇到方言段落，优先开启带注释的字幕轨道，避免错过语境里的笑点与隐喻。</li>
+          <li>群戏与快节奏对白建议关闭弹幕或减少干扰，把注意力留给字幕与画面。</li>
+          <li>看完后回看关键段落，对照字幕记录生词与表达，长期积累会明显提升理解速度。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight -->
+  <section class="block alt" id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Insight</p>
+        <h2>字幕解析：从一句台词看国产剧的表达</h2>
+        <p>字幕在线观看国产内容时，我们常惊叹于某些译法的巧妙。这里挑选三类典型场景，拆解字幕组如何在准确与流畅之间做取舍。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>方言与口语的“可读化”</h3>
+          <p>方言台词若逐字直译，观众未必读得懂；若完全改写，又会丢失地域味。我们的做法是保留核心方言词，用括号补充普通话释义，并在首次出现时加注。这样在字幕在线观看国产年代剧时，既保留质感，又降低理解门槛。</p>
+        </article>
+        <article class="card">
+          <h3>行业术语的“统一表”</h3>
+          <p>医疗、法律、工业题材国产剧常出现专业术语。字幕组建立术语统一表，同一部作品中同一概念只使用一种译法，避免前后不一致。对字幕在线观看国产职业剧的观众来说，稳定的术语能减少认知负担。</p>
+        </article>
+        <article class="card">
+          <h3>诗句与唱词的“分行”</h3>
+          <p>古装剧中的诗词与戏曲唱词，字幕需要分行排版并控制显示时长。我们按韵脚断句，让观众有时间读完再进入下一句。字幕在线观看国产古装作品时，这种排版能保留文字的节奏美感。</p>
+        </article>
+        <article class="card">
+          <h3>语气词的“留白”</h3>
+          <p>“啊”“呢”“吧”等语气词在翻译中容易被省略，却是人物性格的一部分。我们在不影响阅读速度的前提下适度保留，让字幕在线观看国产生活剧时，观众能听出角色说话的软硬与亲疏。</p>
+        </article>
+      </div>
+      <div class="note-strip">
+        <div class="note">
+          <h3>校对节奏</h3>
+          <p>每部作品至少经过听录、校对、时间轴三道流程，长片额外增加术语复核环节。</p>
+        </div>
+        <div class="note">
+          <h3>更新频率</h3>
+          <p>热播国产剧集通常在播出后 12 小时内完成字幕初版，48 小时内完成校对修订。</p>
+        </div>
+        <div class="note">
+          <h3>观众反馈</h3>
+          <p>每条字幕页提供纠错入口，观众可提交时间点与建议，经复核后纳入下一版修订。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>关于字幕在线观看国产的常见问题</h2>
+        <p>整理了观众最常问的几类问题，点击标题即可展开。若仍有疑问，可通过页脚反馈入口联系我们。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">字幕在线观看国产时，为什么同一部片有多种字幕版本？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不同观众的需求不同：有人希望贴近原文，有人更看重阅读顺畅。我们提供直译版与意译版两条轨道，前者保留更多原句结构，后者更符合中文阅读习惯。你可以根据题材与语言难度自由切换，字幕在线观看国产内容时不必拘泥于单一版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">方言较多的国产剧，字幕会做特殊处理吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。方言段落通常采用“保留核心词 + 括号释义”的方式，并在首次出现时给出简短注释。若整部作品方言密度很高，我们会在字幕页顶部提示，方便观众提前判断。字幕在线观看国产年代剧时，这类处理能明显减少理解中断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端观看时字幕太小怎么办？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议横屏观看并适当调大系统字体；我们的字幕排版采用相对单位，会根据屏幕宽度自动调整字号与行距。短剧集版本还提供“简洁模式”，减少装饰元素，把画面空间留给字幕与人物。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现字幕错误，如何反馈？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每条字幕条目下都有纠错入口，提交时请附上时间点与建议译法。校对组会在 3 个工作日内复核，确认后纳入下一版修订，并在更新日志中标注。你的反馈会直接帮助其他字幕在线观看国产的观众。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">多语言字幕会同步更新吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>中文校对完成后，其他语言版本按优先级跟进。热播作品会同步推进，经典影单则按批次更新。我们会在每条影单上标注各语言版本的校对状态，避免观众在字幕在线观看国产内容时遇到版本滞后。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="logo"><span class="logo-mark" aria-hidden="true">语</span><span>语映字幕</span></a>
+        <p>语映字幕专注字幕在线观看国产影视内容的校对与整理，以人工听录、术语统一与时间轴精校为核心，帮助观众更准确地理解国产剧集、纪录片与短剧集。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">平台介绍</a></li>
+          <li><a href="#library">字幕影库</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#insight">字幕解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#library">年代剧字幕</a></li>
+          <li><a href="#library">现实题材影单</a></li>
+          <li><a href="#library">国产纪录片</a></li>
+          <li><a href="#faq">字幕纠错说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">提交纠错</a></li>
+          <li><a href="#top">合作咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 语映字幕 · 字幕在线观看国产观影指南</span>
+      <span>内容为演示用途，字幕版本与影单信息以实际页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var menuToggle = document.getElementById("menuToggle");
+  var navLinks = document.getElementById("navLinks");
+  menuToggle.addEventListener("click", function(){
+    var open = navLinks.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    menuToggle.textContent = open ? "✕" : "☰";
+  });
+  navLinks.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && navLinks.classList.contains("open")){
+      navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded","false");
+      menuToggle.textContent = "☰";
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* Filter chips */
+  var chips = document.querySelectorAll("#filterBar .chip");
+  var cards = document.querySelectorAll("#watchGrid .watch-card");
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.classList.remove("active"); });
+      chip.classList.add("active");
+      var f = chip.getAttribute("data-filter");
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === "all") || (card.getAttribute("data-cat") === f);
+        card.style.display = match ? "" : "none";
+        if(match) visible++;
+      });
+      showToast("已筛选：" + chip.textContent.trim() + "，共 " + visible + " 部");
+    });
+  });
+
+  /* Like / collect toggle */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var liked = btn.classList.toggle("liked");
+      btn.setAttribute("aria-pressed", liked ? "true" : "false");
+      var name = btn.getAttribute("data-like");
+      btn.textContent = liked ? "♥ 已收藏" : "♡ 收藏";
+      showToast(liked ? "已收藏《" + name + "》" : "已取消收藏《" + name + "》");
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll(".faq-q").forEach(function(q){
+    q.addEventListener("click", function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains("open");
+      document.querySelectorAll(".faq-item.open").forEach(function(other){
+        if(other !== item){
+          other.classList.remove("open");
+          other.querySelector(".faq-q").setAttribute("aria-expanded","false");
+        }
+      });
+      item.classList.toggle("open", !isOpen);
+      q.setAttribute("aria-expanded", !isOpen ? "true" : "false");
+    });
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 560){ toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+})();
+</script>
+</body>
+</html>
